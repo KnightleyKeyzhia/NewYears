@@ -12,7 +12,7 @@ window.CONFIG = {
 
   // Put your song beside index.html and write its file name, e.g. "song.mp3".
   // Left empty, the record plays a music box version of Auld Lang Syne.
-  song: "",
+  song: "stars.mp3",
 
   // What the monkey says when he swings in, one bubble per line
   monkeySays: ["Weii.", "I lost my pantat.", "Let's look for em"],

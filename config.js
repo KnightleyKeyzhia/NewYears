@@ -15,7 +15,7 @@ window.CONFIG = {
   song: "",
 
   // What the monkey says when he swings in, one bubble per line
-  monkeySays: ["Hi! It's me.", "I got a bit lost on the way to you.", "Walk with me?"],
+  monkeySays: ["Weii.", "I lost my pantat.", "Let's look for em"],
 
   // The monkey's top speed on the path, in screens per second. Lower is slower.
   monkeySpeed: 0.45,
